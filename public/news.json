@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "kind": "spatialaudio-news",
-  "run_id": "2026-12-14T00:11:33Z",
-  "checked_at": "2026-12-14T00:11:33Z",
-  "last_success_at": "2026-12-14T00:11:33Z",
-  "status": "ok",
+  "run_id": "2026-12-15T05:43:20Z",
+  "checked_at": "2026-12-15T05:43:20Z",
+  "last_success_at": "2026-12-15T05:43:20Z",
+  "status": "partial",
   "max_items": 20,
   "total_archived": 51,
   "policy": {
@@ -23,7 +23,7 @@
       "received": 24,
       "accepted": 0,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2026-12-03T14:37:25Z"
     },
     {
@@ -35,7 +35,7 @@
       "pages": 3,
       "accepted": 10,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2026-11-02T10:10:10Z"
     },
     {
@@ -48,7 +48,7 @@
       "received": 50,
       "accepted": 0,
       "rejected": 50,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2023-04-19T14:26:00Z"
     },
     {
@@ -61,7 +61,7 @@
       "received": 20,
       "accepted": 16,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2026-12-03T14:00:00Z"
     },
     {
@@ -74,21 +74,20 @@
       "received": 20,
       "accepted": 2,
       "rejected": 18,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2026-09-30T11:50:58Z"
     },
     {
       "id": "sparta",
       "name": "SPARTA",
       "url": "https://api.github.com/repos/leomccormack/SPARTA/releases",
-      "status": "ok",
-      "http_status": 200,
-      "endpoint": "https://api.github.com/repos/leomccormack/SPARTA/releases",
-      "received": 11,
-      "accepted": 3,
-      "rejected": 8,
-      "checked_at": "2026-12-14T00:11:33Z",
-      "latest_entry_at": "2026-01-25T16:34:35Z"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
+      "received": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "checked_at": "2026-12-15T05:43:20Z",
+      "latest_entry_at": null
     },
     {
       "id": "mpeg",
@@ -100,21 +99,20 @@
       "received": 10,
       "accepted": 6,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
+      "checked_at": "2026-12-15T05:43:20Z",
       "latest_entry_at": "2026-08-12T05:20:28Z"
     },
     {
       "id": "sofa",
       "name": "SOFAtoolbox / SOFA Acoustics",
       "url": "https://api.github.com/repos/sofacoustics/SOFAtoolbox/releases",
-      "status": "ok",
-      "http_status": 200,
-      "endpoint": "https://api.github.com/repos/sofacoustics/SOFAtoolbox/releases",
-      "received": 1,
-      "accepted": 1,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
+      "received": 0,
+      "accepted": 0,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
-      "latest_entry_at": "2026-08-20T11:28:43Z"
+      "checked_at": "2026-12-15T05:43:20Z",
+      "latest_entry_at": null
     },
     {
       "id": "newsshooter",
@@ -126,8 +124,8 @@
       "received": 20,
       "accepted": 0,
       "rejected": 0,
-      "checked_at": "2026-12-14T00:11:33Z",
-      "latest_entry_at": "2026-12-14T00:01:33Z"
+      "checked_at": "2026-12-15T05:43:20Z",
+      "latest_entry_at": "2026-12-15T05:32:40Z"
     }
   ],
   "items": [
@@ -171,7 +169,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-11-20T09:41:12Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "b16b928d56ba00a421ee",
@@ -213,7 +211,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "290956ab8a3d5bc5a2d4",
@@ -227,7 +225,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T08:58:03Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "0d485b69bc0ce69e5d8a",
@@ -241,7 +239,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "b31cfaffd6fd66834664",
@@ -255,7 +253,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "updated",
       "first_seen_at": "2026-10-30T08:58:03Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "b035a97a101d1ff5e62d",
@@ -269,7 +267,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "847b7941455079a0dee1",
@@ -283,7 +281,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "9ea1e54f06b1b53700c9",
@@ -297,7 +295,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T08:58:03Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "85c0fd17dec72ff1c17b",
@@ -311,7 +309,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "f7c5c3ce748dfa7d1b70",
@@ -339,7 +337,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T08:58:03Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "07723fe8805baeaf4de1",
@@ -353,7 +351,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T08:58:03Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "1ce5226b24c10b641ba9",
@@ -367,7 +365,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T09:24:54Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "e385f1696cbb4d85dc1e",
@@ -381,7 +379,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T09:24:54Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "1cc1fbe89d0692e71bbd",
@@ -395,7 +393,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     },
     {
       "id": "e5fd221d94d360d9acd6",
@@ -409,7 +407,7 @@
       "description_kind": "source_excerpt",
       "date_kind": "published",
       "first_seen_at": "2026-10-30T13:17:50Z",
-      "last_seen_at": "2026-12-14T00:11:33Z"
+      "last_seen_at": "2026-12-15T05:43:20Z"
     }
   ],
   "source_catalog": [
@@ -493,9 +491,9 @@
       "topics": "Aggiornamenti software open source",
       "enabled": true,
       "note": "",
-      "status": "ok",
-      "accepted": 3,
-      "latest_entry_at": "2026-01-25T16:34:35Z"
+      "status": "error",
+      "accepted": 0,
+      "latest_entry_at": null
     },
     {
       "id": "mpeg",
@@ -517,9 +515,9 @@
       "topics": "Formato SOFA, HRTF e strumenti di ricerca",
       "enabled": true,
       "note": "",
-      "status": "ok",
-      "accepted": 1,
-      "latest_entry_at": "2026-08-20T11:28:43Z"
+      "status": "error",
+      "accepted": 0,
+      "latest_entry_at": null
     },
     {
       "id": "newsshooter",
@@ -531,7 +529,7 @@
       "note": "Testata di settore audiovisivo; si applicano i filtri tematici per escludere le notizie non pertinenti all’audio spaziale.",
       "status": "ok",
       "accepted": 0,
-      "latest_entry_at": "2026-12-14T00:01:33Z"
+      "latest_entry_at": "2026-12-15T05:32:40Z"
     }
   ]
 }
